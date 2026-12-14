@@ -28,9 +28,10 @@ body{
 /* ---- hero ---- */
 .hero{padding:90px 0 40px;text-align:center}
 .avatar{
-  width:120px;height:120px;border-radius:50%;margin:0 auto 22px;
-  display:grid;place-items:center;font-size:44px;font-weight:800;
-  color:#0b0f1a;background:var(--grad);
+  width:130px;height:130px;border-radius:50%;margin:0 auto 22px;
+  object-fit:cover;display:block;
+  border:3px solid rgba(255,255,255,.12);
+  background:var(--grad);
   box-shadow:0 10px 40px rgba(110,168,254,.35);
   animation:float 5s ease-in-out infinite;
 }
@@ -96,7 +97,7 @@ footer a{color:var(--accent);text-decoration:none}
 
   <!-- HERO -->
   <header class="hero">
-    <div class="avatar">Q</div>
+    <img class="avatar" src="avatar.webp" alt="Аватар QTine28">
     <h1>Привет, я <b>QTine28</b> 👋</h1>
     <div class="role">Студент · Начинающий веб-разработчик</div>
     <p class="tagline">Учусь делать сайты, Telegram-ботов и небольшие веб-игры. Люблю, когда код работает и красиво выглядит.</p>
