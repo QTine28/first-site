@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QTine28 — проекты</title>
+<style>
+:root{
+  --bg:#0b0f1a;--card:rgba(255,255,255,.04);--border:rgba(255,255,255,.09);
+  --ink:#eef1f8;--ink2:#aab3c5;--muted:#6b7793;--accent:#6ea8fe;
+  --grad:linear-gradient(120deg,#6ea8fe,#9b7dff 55%,#36d6a0);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);
+  background:radial-gradient(900px 500px at 15% -10%,rgba(110,168,254,.18),transparent 60%),var(--bg);
+  min-height:100vh;
+}
+.wrap{max-width:860px;margin:0 auto;padding:60px 20px}
+a.back{color:var(--accent);text-decoration:none;font-size:14px}
+a.back:hover{text-decoration:underline}
+h1{font-size:36px;font-weight:800;margin:14px 0 6px;letter-spacing:-.02em}
+h1 b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--ink2);margin-bottom:30px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px;transition:.22s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent);background:rgba(255,255,255,.06)}
+.card .ic{font-size:28px}
+.card h3{margin:10px 0 6px;font-size:18px}
+.card p{color:var(--ink2);font-size:14px;margin-bottom:10px}
+.card a{color:var(--accent);text-decoration:none;font-size:14px;font-weight:600}
+.card a:hover{text-decoration:underline}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.tag{font-size:12px;padding:3px 10px;border-radius:99px;border:1px solid var(--border);color:var(--muted)}
+footer{margin-top:40px;color:var(--muted);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← на главную</a>
+  <h1>Мои <b>проекты</b> 🚀</h1>
+  <p class="sub">Учебные работы, сделанные во время практики.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="ic">🕹️</div>
+      <h3>Arcade</h3>
+      <p>Аркадные мини-игры на чистом JavaScript.</p>
+      <div class="tags"><span class="tag">HTML</span><span class="tag">JS</span></div>
+      <a href="https://github.com/QTine28/groups2613" target="_blank">Открыть на GitHub →</a>
+    </div>
+    <div class="card">
+      <div class="ic">♟️</div>
+      <h3>Chess</h3>
+      <p>Онлайн-шахматы прямо в браузере.</p>
+      <div class="tags"><span class="tag">JS</span><span class="tag">Logic</span></div>
+      <a href="https://github.com/QTine28/groups2613" target="_blank">Открыть на GitHub →</a>
+    </div>
+    <div class="card">
+      <div class="ic">🌱</div>
+      <h3>PvZ</h3>
+      <p>Мини-клон игры Plants vs Zombies.</p>
+      <div class="tags"><span class="tag">Canvas</span><span class="tag">JS</span></div>
+      <a href="https://github.com/QTine28/groups2613" target="_blank">Открыть на GitHub →</a>
+    </div>
+    <div class="card">
+      <div class="ic">🤖</div>
+      <h3>Takopi Bot</h3>
+      <p>Telegram-бот для учебной группы.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Telegram</span></div>
+      <a href="https://github.com/QTine28" target="_blank">Открыть на GitHub →</a>
+    </div>
+  </div>
+
+  <footer>© <span id="y"></span> QTine28</footer>
+</div>
+<script>document.getElementById("y").textContent=new Date().getFullYear();</script>
+</body>
+</html>
